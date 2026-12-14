@@ -3,32 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#05070d">
+  <meta name="theme-color" content="#0a0c15">
   <meta name="description" content="Word Quest: Find the Word is a clue-based word puzzle game for Android by DDoVi Studio.">
   <title>Word Quest: Find the Word | DDoVi Studio</title>
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="studio-2026.css">
 </head>
-<body>
+<body class="game-page theme-word">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="index.html">
-      <img src="logo.png" alt="DDoVi Studio logo">
+      <img src="logo.png" alt="" width="36" height="36">
       <span>DDoVi Studio</span>
     </a>
     <div class="nav-links">
       <a href="index.html#games">Games</a>
       <a href="index.html#support">Support</a>
-      <a class="keep-mobile" href="egg-vs-stairs-privacy.html">Privacy</a>
+      <a href="privacy.html">Privacy</a>
+
     </div>
   </nav>
 </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <div class="page-hero-inner">
-          <img class="page-icon" src="wordquest-icon.png" alt="Word Quest: Find the Word icon">
+          <div class="page-art"><img class="page-icon" width="256" height="256" src="wordquest-icon.png" alt="Word Quest: Find the Word icon"></div>
           <div>
             <div class="eyebrow">Available on Android</div>
             <h1>Word Quest:<br><span class="gradient-text">Find the Word</span></h1>
@@ -36,10 +38,8 @@
               Read a clue, discover the hidden word and progress through increasingly
               challenging levels in a relaxing puzzle experience.
             </p>
-            <div class="hero-actions" style="justify-content:flex-start">
-              <a class="btn btn-cyan"
-                 href="https://play.google.com/store/apps/details?id=com.ddovi.wordquest"
-                 target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+            <div class="hero-actions">
+              <a class="btn btn-cyan" href="https://play.google.com/store/apps/details?id=com.ddovi.wordquest" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 5 20.1z"/></svg> Get it on Google Play</a>
               <a class="btn btn-secondary" href="privacy.html">Privacy policy</a>
             </div>
           </div>
@@ -76,7 +76,7 @@
 
   <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-copy">© 2026 DDoVi Studio. All rights reserved.</div>
+    <div class="footer-copy">© 2026 DDoVi Studio <span>Independent mobile games</span></div>
     <div class="footer-links">
       <a href="word-quest.html">Word Quest</a>
       <a href="egg-vs-stairs.html">Egg vs Stairs</a>
