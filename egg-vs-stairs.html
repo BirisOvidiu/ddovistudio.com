@@ -3,41 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#05070d">
-  <meta name="description" content="Egg vs Stairs is a one-tap endless climbing game for Android by DDoVi Studio.">
+  <meta name="theme-color" content="#0a0c15">
+  <meta name="description" content="Egg vs Stairs is a tap-controlled endless climbing game for Android by DDoVi Studio.">
   <title>Egg vs Stairs | DDoVi Studio</title>
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="studio-2026.css">
 </head>
-<body>
+<body class="game-page theme-egg">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="index.html">
-      <img src="logo.png" alt="DDoVi Studio logo">
+      <img src="logo.png" alt="" width="36" height="36">
       <span>DDoVi Studio</span>
     </a>
     <div class="nav-links">
       <a href="index.html#games">Games</a>
       <a href="index.html#support">Support</a>
-      <a class="keep-mobile" href="egg-vs-stairs-privacy.html">Privacy</a>
+      <a href="egg-vs-stairs-privacy.html">Privacy</a>
+
     </div>
   </nav>
 </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <div class="page-hero-inner">
-          <img class="page-icon" src="egg-vs-stairs-icon.png" alt="Egg vs Stairs icon">
+          <div class="page-art"><img class="page-icon" width="256" height="256" src="egg-vs-stairs-icon.png" alt="Egg vs Stairs icon"></div>
           <div>
-            <div class="eyebrow">Coming soon to Android</div>
+            <div class="eyebrow">Available on Android</div>
             <h1>Egg <span class="gradient-text">vs Stairs</span></h1>
             <p>
-              A one-tap endless climber where every landing matters. Guide a fragile egg
+              A tap-controlled endless climber where every landing matters. Guide a fragile egg
               through changing stair types, weather, hazards and escalating speed.
             </p>
-            <div class="hero-actions" style="justify-content:flex-start">
-              <span class="btn btn-disabled">Google Play — Coming Soon</span>
+            <div class="hero-actions">
+              <a class="btn btn-egg" href="https://play.google.com/store/apps/details?hl=en-US&id=com.ddovi.egg_vs_stairs" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 5 20.1z"/></svg> Get it on Google Play</a>
               <a class="btn btn-secondary" href="egg-vs-stairs-privacy.html">Privacy policy</a>
             </div>
           </div>
@@ -56,7 +58,7 @@
         <div class="feature-grid">
           <article class="feature-card">
             <div class="feature-icon">↑</div>
-            <h3>One-tap climbing</h3>
+            <h3>Tap-controlled climbing</h3>
             <p>Tap with intent, control each jump and land on the next stair.</p>
           </article>
           <article class="feature-card">
@@ -102,7 +104,7 @@
 
   <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-copy">© 2026 DDoVi Studio. All rights reserved.</div>
+    <div class="footer-copy">© 2026 DDoVi Studio <span>Independent mobile games</span></div>
     <div class="footer-links">
       <a href="word-quest.html">Word Quest</a>
       <a href="egg-vs-stairs.html">Egg vs Stairs</a>
