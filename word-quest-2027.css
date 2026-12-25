@@ -4,8 +4,8 @@
 .wq-gold{background:linear-gradient(115deg,#ffe6ae,#e8ba6e);color:#251b0c;box-shadow:0 10px 24px #dca8562a}
 .wq-hero{position:relative;overflow:hidden;padding:clamp(38px,6vw,88px) 0 0}
 .wq-hero-layout{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.12fr);gap:clamp(25px,5vw,67px);align-items:center}
-.wq-release{display:inline-flex;align-items:center;gap:8px;color:#ffdf9f;background:#a86a1d1b;border:1px solid #e8b87052;border-radius:999px;padding:.42rem .75rem;font:700 .65rem/1.35 ui-monospace,Consolas,monospace;letter-spacing:.065em;max-width:100%}
-.wq-release span{width:7px;height:7px;flex:none;border-radius:50%;background:#ffcf80;box-shadow:0 0 12px #f4c278}
+.wq-release{display:inline-flex;align-items:center;gap:8px;color:#b4f7d0;background:#26694d23;border:1px solid #8cebc352;border-radius:999px;padding:.42rem .75rem;font:700 .65rem/1.35 ui-monospace,Consolas,monospace;letter-spacing:.065em;max-width:100%}
+.wq-release span{width:7px;height:7px;flex:none;border-radius:50%;background:#a7f1c5;box-shadow:0 0 12px #a0f1c2}
 .wq-brand-lockup{display:flex;align-items:center;gap:12px;margin:1.55rem 0 1.15rem;font:750 1.12rem/1.1 Georgia,serif;letter-spacing:.055em;color:#ffda8e}
 .wq-brand-lockup img{width:54px;height:54px;border-radius:14px;box-shadow:0 10px 25px #0008}
 .wq-brand-lockup strong{font:800 .85rem/1 system-ui,sans-serif;color:#fff4d6;background:#84632966;border:1px solid #e0b56d52;border-radius:5px;padding:3px 4px;vertical-align:middle}
